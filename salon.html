@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SALON INFORMATION | Hair Salon RICHE（表参道）</title>
+  <meta name="description" content="Hair Salon RICHE（表参道）のサロン情報・店内ギャラリー・アクセス案内。表参道駅A2出口より徒歩3分。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- 共通ヘッダー（下層ページは白背景のソリッドヘッダー） -->
+  <header class="site-header site-header--solid">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Hair Salon RICHE トップページ">
+        <span class="site-logo__main">Hair Salon RICHE</span>
+        <span class="site-logo__sub">OMOTESANDO TOKYO</span>
+      </a>
+
+      <div class="header-right">
+        <nav aria-label="グローバルナビゲーション">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html" class="nav-link">
+                <span class="nav-link__en">TOP</span>
+                <span class="nav-link__jp">トップ</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="nav-link">
+                <span class="nav-link__en">MENU &amp; PRICE</span>
+                <span class="nav-link__jp">メニュー＆料金</span>
+              </a>
+            </li>
+            <li>
+              <a href="salon.html" class="nav-link is-active">
+                <span class="nav-link__en">SALON</span>
+                <span class="nav-link__jp">サロン情報</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <button type="button" class="header-reserve-btn" data-open-reserve>
+          RESERVATION
+        </button>
+      </div>
+
+      <button type="button" class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- モバイルドロワーメニュー -->
+  <div class="mobile-drawer" aria-hidden="true">
+    <ul class="mobile-drawer__list">
+      <li>
+        <a href="index.html" class="mobile-drawer__link">
+          <span class="mobile-drawer__en">TOP</span>
+          <span class="mobile-drawer__jp">トップページ</span>
+        </a>
+      </li>
+      <li>
+        <a href="menu.html" class="mobile-drawer__link">
+          <span class="mobile-drawer__en">MENU &amp; PRICE</span>
+          <span class="mobile-drawer__jp">メニュー＆料金</span>
+        </a>
+      </li>
+      <li>
+        <a href="salon.html" class="mobile-drawer__link">
+          <span class="mobile-drawer__en">SALON</span>
+          <span class="mobile-drawer__jp">サロン情報</span>
+        </a>
+      </li>
+    </ul>
+    <button type="button" class="btn-riche btn-riche--gold" data-open-reserve>
+      <span>RESERVATION / ご予約</span>
+      <span class="btn-arrow" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <main>
+    <!-- ページヘッダー -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero__en">Salon Information</p>
+        <h1 class="page-hero__title">サロン情報・アクセス</h1>
+        <p class="page-hero__desc">
+          表参道の静かな一角に佇む、<br class="sp-only">大人のためのプライベート空間。<br>
+          柔らかな自然光と上質なインテリアに包まれて、<br class="sp-only">心安らぐひとときをお過ごしください。
+        </p>
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="index.html">TOP</a>
+          <span>/</span>
+          <span>SALON</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- サロン内観・外観ギャラリー -->
+    <section class="section" aria-label="サロンギャラリー">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-en section-en--watermark" aria-hidden="true">Gallery</span>
+          <span class="section-label">SPACE</span>
+          <h2 class="section-title">サロンの内観・外観</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal" data-gallery-item data-en="Styling Floor" data-jp="自然光が差し込む開放的なセット面（内観）">
+            <div class="gallery-card__media">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1400&q=80"
+                alt="自然光が差し込む Hair Salon RICHE のセット面">
+            </div>
+            <figcaption class="gallery-card__meta">
+              <span class="gallery-card__en">Styling Floor</span>
+              <span class="gallery-card__jp">ゆとりあるセット面・内観</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-gallery-item data-en="Private Lounge"
+            data-jp="モノトーンとゴールドを基調とした洗練空間（内観）">
+            <div class="gallery-card__media">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1400&q=80"
+                alt="落ち着いた雰囲気のサロン内観・施術空間">
+            </div>
+            <figcaption class="gallery-card__meta">
+              <span class="gallery-card__en">Private Lounge</span>
+              <span class="gallery-card__jp">穏やかな時間が流れる施術空間</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-gallery-item data-en="Care &amp; Ritual"
+            data-jp="厳選したケアプロダクトと上質な施術スペース（内観）">
+            <div class="gallery-card__media">
+              <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?auto=format&fit=crop&w=1400&q=80"
+                alt="丁寧なカウンセリングとスタイリングスペース">
+            </div>
+            <figcaption class="gallery-card__meta">
+              <span class="gallery-card__en">Care &amp; Ritual</span>
+              <span class="gallery-card__jp">パーソナルケアスペース</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-gallery-item data-en="Entrance &amp; Exterior"
+            data-jp="表参道の路地裏に佇む隠れ家エントランス（外観）">
+            <div class="gallery-card__media">
+              <img src="Image_orcjdzorcjdzorcj.jpg" alt="Hair Salon RICHE の洗練された外観・エントランスイメージ">
+            </div>
+            <figcaption class="gallery-card__meta">
+              <span class="gallery-card__en">Entrance &amp; Exterior</span>
+              <span class="gallery-card__jp">外観・レセプションイメージ</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 店舗詳細・アクセス案内 -->
+    <section class="section section--gray" aria-label="店舗詳細およびアクセス">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-en section-en--watermark" aria-hidden="true">Information</span>
+          <span class="section-label">SALON DATA</span>
+          <h2 class="section-title">店舗情報・アクセス</h2>
+        </div>
+
+        <div class="salon-info-grid">
+          <dl class="info-table reveal">
+            <div class="info-table__row">
+              <dt class="info-table__label">サロン名</dt>
+              <dd class="info-table__value">Hair Salon RICHE（ヘアサロン リッシュ）</dd>
+            </div>
+            <div class="info-table__row">
+              <dt class="info-table__label">住所</dt>
+              <dd class="info-table__value">〒150-0001<br>東京都渋谷区神宮前4-XX-XX 2F</dd>
+            </div>
+            <div class="info-table__row">
+              <dt class="info-table__label">電話番号</dt>
+              <dd class="info-table__value">03-XXXX-XXXX</dd>
+            </div>
+            <div class="info-table__row">
+              <dt class="info-table__label">営業時間</dt>
+              <dd class="info-table__value">
+                平日 10:00-20:00<br>
+                土日祝 9:00-19:00
+              </dd>
+            </div>
+            <div class="info-table__row">
+              <dt class="info-table__label">定休日</dt>
+              <dd class="info-table__value">毎週火曜日</dd>
+            </div>
+            <div class="info-table__row">
+              <dt class="info-table__label">アクセス</dt>
+              <dd class="info-table__value">
+                東京メトロ銀座線・千代田線・半蔵門線<br>
+                表参道駅 A2出口より徒歩3分
+              </dd>
+            </div>
+          </dl>
+
+          <div class="access-guide reveal">
+            <h3 class="access-guide__title">Access Guide</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 24px; color: var(--color-text-sub);">
+              表参道駅 A2出口からの道のりをご案内いたします。
+            </p>
+            <ol class="access-guide__steps">
+              <li class="access-guide__step">
+                <span class="access-guide__num">01.</span>
+                <span>表参道駅 A2出口を地上へ出て、表参道ヒルズ方向へ進みます。</span>
+              </li>
+              <li class="access-guide__step">
+                <span class="access-guide__num">02.</span>
+                <span>原二本通りを右折し、閑静なブティック街を直進します。</span>
+              </li>
+              <li class="access-guide__step">
+                <span class="access-guide__num">03.</span>
+                <span>左手の白を基調とした建物の2階が Hair Salon RICHE です。</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Googleマップ埋め込み
+         ※ maps.google.com/maps?output=embed は旧形式のため非推奨。
+            www.google.com/maps/embed?pb= の正式埋め込みURLを使用する。
+            ここでは表参道駅（神宮前4丁目付近）の公式埋め込みコードを使用。
+    -->
+    <section class="section section--gray map-section" aria-label="Googleマップ">
+      <div class="container reveal">
+        <div class="map-frame">
+          <iframe title="Hair Salon RICHE 周辺地図（表参道駅A2出口・東京都渋谷区神宮前4丁目付近）"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.4593506406287!2d139.70975531525978!3d35.665143180197974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ca22bf7814d%3A0xb66e2492eb3c1cf2!2z5Lic5Lqs6YO96riF6LC35Yy65oSb5a6J5YmN77yU5LiB55uu77yX77yV77yX!5e0!3m2!1sja!2sjp!4v1699000000000!5m2!1sja!2sjp"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 予約CTAバンド -->
+    <section class="cta-band" aria-label="ご予約のご案内">
+      <div class="container reveal">
+        <p class="cta-band__en">Reservation</p>
+        <p class="cta-band__text">
+          初めてご来店のお客様は、全メニュー20%OFFにてご優待いたします。
+        </p>
+        <button type="button" class="btn-riche btn-riche--gold" data-open-reserve>
+          <span>WEB予約はこちら</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 共通フッター -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand__logo">Hair Salon RICHE</p>
+          <p class="footer-brand__sub">OMOTESANDO TOKYO</p>
+          <p class="footer-brand__info">
+            〒150-0001 東京都渋谷区神宮前4-XX-XX 2F<br>
+            表参道駅 A2出口より徒歩3分<br>
+            TEL：03-XXXX-XXXX
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">NAVIGATION</p>
+          <ul class="footer-nav">
+            <li><a href="index.html">トップページ / TOP</a></li>
+            <li><a href="menu.html">メニュー＆料金 / MENU &amp; PRICE</a></li>
+            <li><a href="salon.html">サロン情報 / SALON</a></li>
+            <li><button type="button" data-open-reserve>オンライン予約 / RESERVATION</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">OPENING HOURS</p>
+          <p class="footer-hours">
+            平日：10:00 - 20:00<br>
+            土日祝：9:00 - 19:00<br>
+            定休日：毎週火曜日
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Hair Salon RICHE — Omotesando, Tokyo</span>
+        <span>&copy; 2026 Hair Salon RICHE. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Web予約モーダル -->
+  <div class="modal-backdrop" id="reserveModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="reserveModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="閉じる">&times;</button>
+
+      <div id="reserveFormBody">
+        <p class="modal-en">RESERVATION</p>
+        <h2 class="modal-title" id="reserveModalTitle">オンラインご予約リクエスト</h2>
+
+        <form id="reserveForm">
+          <div class="form-group">
+            <label for="reserveName" class="form-label">お名前</label>
+            <input type="text" id="reserveName" class="form-control" placeholder="例：山田 美咲" required>
+          </div>
+
+          <div class="form-group">
+            <label for="reserveMenu" class="form-label">ご希望メニュー</label>
+            <select id="reserveMenu" class="form-control" required>
+              <option value="">メニューをお選びください</option>
+              <option value="初回限定20%OFF（カット＋カラー）">【初回限定20%OFF】カット＋フルカラー</option>
+              <option value="レディースカット">レディースカット（¥7,700）</option>
+              <option value="フルカラー">フルカラー（¥8,800〜）</option>
+              <option value="デジタルパーマ">デジタルパーマ（¥13,200〜）</option>
+              <option value="髪質改善トリートメント">髪質改善トリートメント（¥16,500〜）</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="reserveStylist" class="form-label">担当スタイリスト</label>
+            <select id="reserveStylist" class="form-control">
+              <option value="指名なし">指名なし</option>
+              <option value="田中 翔（オーナースタイリスト）">田中 翔（オーナースタイリスト）</option>
+              <option value="鈴木 あかり（トップスタイリスト）">鈴木 あかり（トップスタイリスト）</option>
+              <option value="佐々木 遥（カラーリスト）">佐々木 遥（カラーリスト）</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="reserveDate" class="form-label">ご希望日時</label>
+            <input type="datetime-local" id="reserveDate" class="form-control" required>
+          </div>
+
+          <button type="submit" class="btn-riche" style="width: 100%; margin-top: 8px;">
+            <span>予約リクエストを送信する</span>
+            <span class="btn-arrow" aria-hidden="true"></span>
+          </button>
+        </form>
+      </div>
+
+      <div id="reserveResultBody" class="modal-result" hidden>
+        <p class="modal-result__icon">Thank You</p>
+        <h3 class="modal-title" style="border-bottom: none; margin-bottom: 12px;">ご予約リクエストを承りました</h3>
+        <p class="modal-result__text">
+          このたびは Hair Salon RICHE へご予約リクエストをいただき誠にありがとうございます。<br>
+          担当者より確認のうえ、折り返しご連絡申し上げます。<br>
+          お急ぎの際はお電話（03-XXXX-XXXX）にてお問い合わせください。
+        </p>
+        <button type="button" class="btn-riche" data-close-modal>
+          <span>閉じる</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ギャラリーライトボックスモーダル -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="ギャラリー画像拡大表示">
+    <div class="modal-dialog modal-dialog--lightbox">
+      <button type="button" class="modal-close" data-close-modal aria-label="閉じる">&times;</button>
+      <img id="lightboxImg" src="" alt="" class="lightbox-img">
+      <div class="lightbox-caption">
+        <span id="lightboxEn" style="font-family: var(--font-en); font-style: italic; color: var(--color-gold);"></span>
+        <span id="lightboxJp"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

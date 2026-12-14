@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MENU &amp; PRICE | Hair Salon RICHE（表参道）</title>
+  <meta name="description" content="Hair Salon RICHE（表参道）のメニュー＆料金一覧。カット、カラー、パーマ、髪質改善トリートメントなど。初回限定全メニュー20%OFFクーポン実施中。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- 共通ヘッダー（下層ページは白背景のソリッドヘッダー） -->
+  <header class="site-header site-header--solid">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Hair Salon RICHE トップページ">
+        <span class="site-logo__main">Hair Salon RICHE</span>
+        <span class="site-logo__sub">OMOTESANDO TOKYO</span>
+      </a>
+
+      <div class="header-right">
+        <nav aria-label="グローバルナビゲーション">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html" class="nav-link">
+                <span class="nav-link__en">TOP</span>
+                <span class="nav-link__jp">トップ</span>
+              </a>
+            </li>
+            <li>
+              <a href="menu.html" class="nav-link is-active">
+                <span class="nav-link__en">MENU &amp; PRICE</span>
+                <span class="nav-link__jp">メニュー＆料金</span>
+              </a>
+            </li>
+            <li>
+              <a href="salon.html" class="nav-link">
+                <span class="nav-link__en">SALON</span>
+                <span class="nav-link__jp">サロン情報</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <button type="button" class="header-reserve-btn" data-open-reserve>
+          RESERVATION
+        </button>
+      </div>
+
+      <button type="button" class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- モバイルドロワーメニュー -->
+  <div class="mobile-drawer" aria-hidden="true">
+    <ul class="mobile-drawer__list">
+      <li>
+        <a href="index.html" class="mobile-drawer__link">
+          <span class="mobile-drawer__en">TOP</span>
+          <span class="mobile-drawer__jp">トップページ</span>
+        </a>
+      </li>
+      <li>
+        <a href="menu.html" class="mobile-drawer__link">
+          <span class="mobile-drawer__en">MENU &amp; PRICE</span>
+          <span class="mobile-drawer__jp">メニュー＆料金</span>
+        </a>
+      </li>
+      <li>
+        <a href="salon.html" class="mobile-drawer__link">
+          <span class="mobile-drawer__en">SALON</span>
+          <span class="mobile-drawer__jp">サロン情報</span>
+        </a>
+      </li>
+    </ul>
+    <button type="button" class="btn-riche btn-riche--gold" data-open-reserve>
+      <span>RESERVATION / ご予約</span>
+      <span class="btn-arrow" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <main>
+    <!-- ページヘッダー -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero__en">Menu &amp; Price</p>
+        <h1 class="page-hero__title">メニュー＆料金</h1>
+        <p class="page-hero__desc">
+          髪と頭皮への優しさを第一に、厳選した薬剤と<br class="sp-only">繊細な技術をご提供いたします。<br>
+          すべてのメニューに丁寧な<br class="sp-only">パーソナルカウンセリングを含みます。
+        </p>
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="index.html">TOP</a>
+          <span>/</span>
+          <span>MENU &amp; PRICE</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 初回限定クーポンバナー -->
+    <section class="coupon-section" aria-label="初回限定クーポン">
+      <div class="container">
+        <div class="coupon-banner reveal">
+          <p class="coupon-banner__en">FIRST VISIT PRIVILEGE</p>
+          <h2 class="coupon-banner__title">初回限定ご優待クーポン</h2>
+          <p class="coupon-banner__offer">全メニュー 20% OFF</p>
+          <p class="coupon-banner__note">
+            Hair Salon RICHE に<br class="sp-only">初めてご来店いただくお客様へ、<br class="sp-only">すべての施術メニューを20%OFFにて<br
+              class="sp-only">ご案内いたします。<br>
+            ご予約時に「初回限定クーポン利用」の旨をお選びください。
+          </p>
+          <button type="button" class="btn-riche btn-riche--gold" data-open-reserve
+            data-preset-menu="初回限定20%OFF（カット＋カラー）">
+            <span>このクーポンで予約する</span>
+            <span class="btn-arrow" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- カテゴリ別料金表 -->
+    <section class="section" aria-label="カテゴリ別料金表">
+      <div class="container">
+        <div class="menu-categories">
+
+          <!-- 01. カット -->
+          <div class="menu-category reveal">
+            <div class="menu-category__head">
+              <p class="menu-category__num">01</p>
+              <h2 class="menu-category__en">Cut</h2>
+              <p class="menu-category__jp">カット</p>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">レディース</h3>
+                  <p class="menu-item__desc">骨格や髪質を見極め、ご自宅での再現性まで計算したデザインカット（シャンプー・ブロー込）</p>
+                </div>
+                <span class="menu-item__price">¥7,700</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">メンズ</h3>
+                  <p class="menu-item__desc">ビジネスからプライベートまで品格を宿す洗練されたメンズカット（シャンプー・ブロー込）</p>
+                </div>
+                <span class="menu-item__price">¥6,600</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">前髪カット</h3>
+                  <p class="menu-item__desc">お顔の印象を左右する前髪・顔まわりの繊細なバランス調整</p>
+                </div>
+                <span class="menu-item__price">¥1,100</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 02. カラー -->
+          <div class="menu-category reveal">
+            <div class="menu-category__head">
+              <p class="menu-category__num">02</p>
+              <h2 class="menu-category__en">Color</h2>
+              <p class="menu-category__jp">カラー</p>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">フルカラー</h3>
+                  <p class="menu-item__desc">肌映りを美しく見せる透明感と、ダメージを抑えた艶やかな全体カラー</p>
+                </div>
+                <span class="menu-item__price">¥8,800〜</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">リタッチ</h3>
+                  <p class="menu-item__desc">根元の伸びた部分を既染部へ自然になじませるメンテナンスカラー</p>
+                </div>
+                <span class="menu-item__price">¥6,600〜</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">ハイライト</h3>
+                  <p class="menu-item__desc">上品な立体感と陰影を添える繊細なデザインハイライト（白髪ぼかしにも対応）</p>
+                </div>
+                <span class="menu-item__price">¥5,500〜</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 03. パーマ -->
+          <div class="menu-category reveal">
+            <div class="menu-category__head">
+              <p class="menu-category__num">03</p>
+              <h2 class="menu-category__en">Perm</h2>
+              <p class="menu-category__jp">パーマ</p>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">デジタルパーマ</h3>
+                  <p class="menu-item__desc">乾かすだけで柔らかな弾力のあるカールが持続する大人向け形状記憶パーマ</p>
+                </div>
+                <span class="menu-item__price">¥13,200〜</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">コスメパーマ</h3>
+                  <p class="menu-item__desc">化粧品登録の優しい薬剤を使用し、髪への負担を最小限に抑えた自然なウェーブ</p>
+                </div>
+                <span class="menu-item__price">¥11,000〜</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 04. トリートメント -->
+          <div class="menu-category reveal">
+            <div class="menu-category__head">
+              <p class="menu-category__num">04</p>
+              <h2 class="menu-category__en">Treatment</h2>
+              <p class="menu-category__jp">トリートメント</p>
+            </div>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">TOKIOトリートメント</h3>
+                  <p class="menu-item__desc">特許技術インカラミにより毛髪強度を内側から補修し、軽やかで上質な艶へ導きます</p>
+                </div>
+                <span class="menu-item__price">¥5,500〜</span>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__info">
+                  <h3 class="menu-item__name">髪質改善</h3>
+                  <p class="menu-item__desc">年齢とともに変化するうねりやパサつきを整え、芯から潤う素髪のような美しさへ</p>
+                </div>
+                <span class="menu-item__price">¥16,500〜</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="menu-notes reveal">
+          <p>※ 表示価格はすべて税込価格です。</p>
+          <p>※ カラー・パーマ・トリートメントは髪の長さ（ミディアム・ロング）により別途ロング料金をいただく場合がございます。</p>
+          <p>※ カラー・パーマ・トリートメントのみの施術をご希望の場合、別途シャンプーブロー代（¥2,200）を申し受けます。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 予約CTAバンド -->
+    <section class="cta-band" aria-label="ご予約のご案内">
+      <div class="container reveal">
+        <p class="cta-band__en">Reservation</p>
+        <p class="cta-band__text">
+          メニュー選びに迷われた際も、<br class="sp-only">当日のカウンセリングにて<br class="sp-only">最適なプランをご提案いたします。
+        </p>
+        <button type="button" class="btn-riche btn-riche--gold" data-open-reserve>
+          <span>WEB予約はこちら</span>
+          <span class="btn-arrow" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 共通フッター -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand__logo">Hair Salon RICHE</p>
+          <p class="footer-brand__sub">OMOTESANDO TOKYO</p>
+          <p class="footer-brand__info">
+            〒150-0001 東京都渋谷区神宮前4-XX-XX 2F<br>
+            表参道駅 A2出口より徒歩3分<br>
+            TEL：03-XXXX-XXXX
+
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">NAVIGATION</p>
+          <ul class="footer-nav">
+            <li><a href="index.html">トップページ / TOP</a></li>
+            <li><a href="menu.html">メニュー＆料金 / MENU &amp; PRICE</a></li>
+            <li><a href="salon.html">サロン情報 / SALON</a></li>
+            <li><button type="button" data-open-reserve>オンライン予約 / RESERVATION</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">OPENING HOURS</p>
+          <p class="footer-hours">
+            平日：10:00 - 20:00<br>
+            土日祝：9:00 - 19:00<br>
+            定休日：毎週火曜日
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Hair Salon RICHE — Omotesando, Tokyo</span>
+        <span>&copy; 2026 Hair Salon RICHE. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Web予約モーダル -->
+  <div class="modal-backdrop" id="reserveModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="reserveModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="閉じる">&times;</button>
+
+      <div id="reserveFormBody">
+        <p class="modal-en">RESERVATION</p>
+        <h2 class="modal-title" id="reserveModalTitle">オンラインご予約リクエスト</h2>
+
+        <form id="reserveForm">
+          <div class="form-group">
+            <label for="reserveName" class="form-label">お名前</label>
+            <input type="text" id="reserveName" class="form-control" placeholder="例：山田 美咲" required>
+          </div>
+
+          <div class="form-group">
+            <label for="reserveMenu" class="form-label">ご希望メニュー</label>
+            <select id="reserveMenu" class="form-control" required>
+              <option value="">メニューをお選びください</option>
+              <option value="初回限定20%OFF（カット＋カラー）">【初回限定20%OFF】カット＋フルカラー</option>
+              <option value="レディースカット">レディースカット（¥7,700）</option>
+              <option value="フルカラー">フルカラー（¥8,800〜）</option>
+              <option value="デジタルパーマ">デジタルパーマ（¥13,200〜）</option>
+              <option value="髪質改善トリートメント">髪質改善トリートメント（¥16,500〜）</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="reserveStylist" class="form-label">担当スタイリスト</label>
+            <select id="reserveStylist" class="form-control">
+              <option value="指名なし">指名なし</option>
+              <option value="田中 翔（オーナースタイリスト）">田中 翔（オーナースタイリスト）</option>
+              <option value="鈴木 あかり（トップスタイリスト）">鈴木 あかり（トップスタイリスト）</option>
+              <option value="佐々木 遥（カラーリスト）">佐々木 遥（カラーリスト）</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="reserveDate" class="form-label">ご希望日時</label>
+            <input type="datetime-local" id="reserveDate" class="form-control" required>
+          </div>
+
+          <button type="submit" class="btn-riche" style="width: 100%; margin-top: 8px;">
+            <span>予約リクエストを送信する</span>
+            <span class="btn-arrow" aria-hidden="true"></span>
+          </button>
+        </form>
+      </div>
+
+      <div id="reserveResultBody" class="modal-result" hidden>
+        <p class="modal-result__icon">Thank You</p>
+        <h3 class="modal-title" style="border-bottom: none; margin-bottom: 12px;">ご予約リクエストを承りました</h3>
+        <p class="modal-result__text">
+          このたびは Hair Salon RICHE へご予約リクエストをいただき誠にありがとうございます。<br>
+          担当者より確認のうえ、折り返しご連絡申し上げます。<br>
+          お急ぎの際はお電話（03-XXXX-XXXX）にてお問い合わせください。
+        </p>
+        <button type="button" class="btn-riche" data-close-modal>
+          <span>閉じる</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
